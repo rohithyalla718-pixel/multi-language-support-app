@@ -27,7 +27,9 @@
 
 **▶️ [Watch the full demo video (MP4)](docs/demo.mp4)**
 
-<img src="docs/screenshots/01-english.png" width="300" alt="Multi-Language Support App running on a real phone" />
+| English | తెలుగు | हिन्दी | Español |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-english.png" width="220" /> | <img src="docs/screenshots/02-telugu.png" width="220" /> | <img src="docs/screenshots/03-hindi.png" width="220" /> | <img src="docs/screenshots/04-spanish.png" width="220" /> |
 
 <sub>Running on a real Android phone.</sub>
 
